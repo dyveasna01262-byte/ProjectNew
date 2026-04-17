@@ -1,0 +1,79 @@
+
+.content{
+  /* background-image: url('https://i.pinimg.com/1200x/b6/21/d9/b621d91eb823100720936a217ab2251f.jpg'); */
+  /* background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover; */
+  background-color: rgb(245, 242, 242);
+  width: 100%;
+  height: 100vh;
+  display: flex;
+   font-family: "Roboto Slab", serif;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.left{
+
+   width: 50%;
+   padding-left: 50px;
+   height: 100vh;
+   display: flex;
+   justify-content: center;
+   align-items: start;
+   flex-direction: column;
+ 
+}
+.left>h2{
+  font-size: 25px;
+  font-weight: bold;
+  color: rgb(3, 3, 3);
+}
+.left>p{
+  color: rgb(0, 0, 0);
+}
+.left>h1{
+  font-size: 60px;
+  font-weight: bold;
+  color: rgb(222, 144, 17);
+}
+#btn{
+  padding-top: 30px;
+  width: 70%;
+  display: flex;
+   justify-content: center;
+   align-items: center;
+}
+
+.right{
+    display: flex;
+   justify-content: center;
+   align-items: center;
+   width: 50%;
+    height: 100vh;
+}
+#txt {
+  overflow: hidden; 
+  border-right: .15em solid orange; 
+  white-space: nowrap; 
+  margin: 0 auto; 
+  letter-spacing: .15em; 
+
+  animation: 
+    typing 3.5s steps(40, end) infinite,
+    blink-caret .75s step-end infinite;
+}
+
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 40% }
+}
+
+.cart:hover{
+   transform: translateY(-5px);
+}
+@keyframes blink-caret {
+  from, to { border-color: transparent }
+  50% { border-color: orange; }
+}
